@@ -1,0 +1,43 @@
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:chart="clr-namespace:Microcharts.Maui;assembly=Microcharts.Maui"
+    x:Class="FullTank.Views.DashboardPage"
+    BackgroundColor="#0B1E2D">
+
+    <VerticalStackLayout Padding="20" Spacing="20">
+
+        <Label Text="📊 Dashboard"
+               FontSize="24"
+               FontAttributes="Bold"
+               TextColor="White"/>
+
+        <Frame BackgroundColor="#1E2F3F"
+               CornerRadius="20"
+               Padding="15">
+
+            <chart:ChartView x:Name="ChartView"
+                             HeightRequest="220"/>
+
+        </Frame>
+
+        <Frame BackgroundColor="#1E2F3F"
+               CornerRadius="20"
+               Padding="15">
+
+            <VerticalStackLayout>
+                <Label x:Name="AvgLabel"
+                       Text="Promedio"
+                       TextColor="White"
+                       FontSize="18"/>
+
+                <Label x:Name="TotalLabel"
+                       Text="Total"
+                       TextColor="White"
+                       FontSize="18"/>
+            </VerticalStackLayout>
+
+        </Frame>
+
+    </VerticalStackLayout>
+</ContentPage>

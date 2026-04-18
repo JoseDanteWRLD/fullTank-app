@@ -1,0 +1,68 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FullTank.Views.AddFuelPage"
+             BackgroundColor="#121212"
+             NavigationPage.HasNavigationBar="False">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Label Text="⛽ Registrar Combustible"
+                   FontSize="24"
+                   TextColor="White"
+                   HorizontalOptions="Center"/>
+
+            <!-- Cantidad -->
+            <Frame CornerRadius="12" BackgroundColor="#1E1E1E" Padding="10">
+                <Entry x:Name="LitersEntry"
+                       Placeholder="Cantidad"
+                       TextColor="White"
+                       PlaceholderColor="#888"
+                       Keyboard="Numeric"
+                       BackgroundColor="Transparent"/>
+            </Frame>
+
+            <!-- Precio -->
+            <Frame CornerRadius="12" BackgroundColor="#1E1E1E" Padding="10">
+                <Entry x:Name="PriceEntry"
+                       Placeholder="Precio"
+                       TextColor="White"
+                       PlaceholderColor="#888"
+                       Keyboard="Numeric"
+                       BackgroundColor="Transparent"/>
+            </Frame>
+
+            <!-- Kilometraje -->
+            <Frame CornerRadius="12" BackgroundColor="#1E1E1E" Padding="10">
+                <Entry x:Name="OdometerEntry"
+                       Placeholder="Kilometraje"
+                       TextColor="White"
+                       PlaceholderColor="#888"
+                       Keyboard="Numeric"
+                       BackgroundColor="Transparent"/>
+            </Frame>
+
+            <!-- Unidad -->
+            <Frame CornerRadius="12" BackgroundColor="#1E1E1E" Padding="10">
+                <Picker x:Name="UnitPicker"
+                        Title="Unidad"
+                        TitleColor="White"
+                        TextColor="White">
+                    <Picker.Items>
+                        <x:String>Litros</x:String>
+                        <x:String>Galones</x:String>
+                    </Picker.Items>
+                </Picker>
+            </Frame>
+
+            <!-- Botón -->
+            <Button Text="Guardar"
+                    BackgroundColor="#00C853"
+                    TextColor="White"
+                    CornerRadius="12"
+                    HeightRequest="55"
+                    Clicked="OnSaveClicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
